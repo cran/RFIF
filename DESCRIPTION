@@ -1,7 +1,7 @@
 Package: RFIF
 Type: Package
 Title: Fast Iterative Filtering (FIF) with Portable FFT Backend
-Version: 1.0.1
+Version: 1.0.2
 Authors@R: 
     person("Chuck", "Coleman", role = c("aut","cre"), email = "cdcoleman113@gmail.com",
     	comment = c(ORCID = "0000-0001-6940-8117"))
@@ -19,9 +19,9 @@ VignetteBuilder: knitr
 URL: https://github.com/ChuckColeman/RFIF
 BugReports: https://github.com/ChuckColeman/RFIF/issues
 NeedsCompilation: yes
-Packaged: 2026-04-08 16:22:03 UTC; Common
+Packaged: 2026-05-23 22:25:57 UTC; Common
 Author: Chuck Coleman [aut, cre] (ORCID:
     <https://orcid.org/0000-0001-6940-8117>)
 Maintainer: Chuck Coleman <cdcoleman113@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-04-10 08:20:25 UTC
+Date/Publication: 2026-05-24 14:40:08 UTC
